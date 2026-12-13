@@ -1,11 +1,14 @@
-# Derived from imports in the source; unpinned. Pin with `pip freeze` from your working .venv before committing.
-fastapi
-uvicorn
-sqlalchemy
-pydantic
-pandas
-scikit-learn
-joblib
-requests
-python-dotenv
-google-genai
+# Pinned to the versions the bundled model files (app/ml/*.pkl) were trained with.
+# scikit-learn pickles are not portable across versions.
+fastapi==0.139.0
+uvicorn==0.50.0
+sqlalchemy==2.0.51
+pydantic==2.13.4
+pandas==3.0.3
+numpy==2.5.1
+scikit-learn==1.9.0
+scipy==1.18.0
+joblib==1.5.3
+requests==2.34.2
+python-dotenv==1.2.2
+google-genai==2.10.0
