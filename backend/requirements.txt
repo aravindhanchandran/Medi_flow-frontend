@@ -1,0 +1,11 @@
+# Derived from imports in the source; unpinned. Pin with `pip freeze` from your working .venv before committing.
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+pandas
+scikit-learn
+joblib
+requests
+python-dotenv
+google-genai
